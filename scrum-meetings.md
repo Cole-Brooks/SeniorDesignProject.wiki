@@ -15,3 +15,6 @@ Ann: Did a first pass on the proposal. Highlighted areas that need to be updated
 Steve: No work done this weekend. Going to begin updates to final prop tomorrow. No blockers noted.
 Hongyu:  
 
+### Sprint Check In #1:
+
+Made sure that we're still on track for the proposal. Confirmed that we will still commit to our Sprint 1 Goals.
