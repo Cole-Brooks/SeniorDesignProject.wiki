@@ -18,3 +18,11 @@ Hongyu:
 ### Sprint Check In #1:
 
 Made sure that we're still on track for the proposal. Confirmed that we will still commit to our Sprint 1 Goals.
+
+### 1/26/2022:
+
+Attendees: Cole, Ann (Steve had an appointment, Hongyu was not available)
+
+Cole: Finished A001. Beginning work on A002 today.
+
+Ann: Still working on the proposal and starting to get tickets created on Monday.com board
