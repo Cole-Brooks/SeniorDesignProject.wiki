@@ -6,3 +6,12 @@ Spoke about scheduling. The plan for this semester is to meet up MWF 12:15-12:30
 
 Spoke about starting the first sprint. Main idea is to get a base for the rest of the sprints to build off of. We'll plan on getting a basic website implemented, but content and functionality won't be there. Additionally, we plan on getting the hardware system functioning enough to use the camera. Finally we'll begin writing system tests.
 
+### 1/23/2022:
+
+Cole: No work done this weekend. Going to begin updates to final prop today. No blockers noted.
+
+Ann: Did a first pass on the proposal. Highlighted areas that need to be updated. Going to continue working on that today. No Blockers noted.
+
+Steve: No work done this weekend. Going to begin updates to final prop tomorrow. No blockers noted.
+Hongyu:  
+
