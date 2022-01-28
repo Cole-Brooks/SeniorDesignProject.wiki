@@ -26,3 +26,13 @@ Attendees: Cole, Ann (Steve had an appointment, Hongyu was not available)
 Cole: Finished A001. Beginning work on A002 today.
 
 Ann: Still working on the proposal and starting to get tickets created on Monday.com board
+
+### 1/28/2022:
+
+Attendees: Cole, Steve, Hongyu
+
+Cole: Began assembly of the testing apparatus. Will likely finish over the weekend.
+
+Hongyu: Going to start on interfacing the raspberry pi, camera, and motion sensor pending Cole gives him the pi camera at some point on Friday.
+
+Steve: Going to implement a basic server and add a single page over the weekend.
