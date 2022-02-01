@@ -36,3 +36,13 @@ Cole: Began assembly of the testing apparatus. Will likely finish over the weeke
 Hongyu: Going to start on interfacing the raspberry pi, camera, and motion sensor pending Cole gives him the pi camera at some point on Friday.
 
 Steve: Going to implement a basic server and add a single page over the weekend.
+
+### 1/28/2022:
+
+Attendees: Ann, Steve, Hongyu
+
+Ann: Will begin creating UI storyboards for initial pages of the website.
+
+Steve: Set up server and initial site (deployed currently on Heroku). Will begin implementing backend functionalities.
+
+Hongyu: Got camera and motion sensor to work. Will continue to refine motion sensor and begin working on next sprint tasks. Will also help Ann with using React as needed.
