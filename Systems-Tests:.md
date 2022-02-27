@@ -75,3 +75,8 @@ This test may be performed with or without a vehicle for convenience. In the cas
 | ------------- | ------------- |
 | Remove license plate from test vehicle. Approach the system with the vehicle. Observe the display posts a notification that the system cannot recognize the vehicle. ||
 
+## The system shall function within 10 seconds
+| Test Step | Results |
+| ------------- | ------------- |
+| Approach the system with a valid vehicle. Start a stopwatch when the vehicle is within range of the system. Stop the stopwatch when the gate opens. ||
+| Repeat step 1 10 times, observe the average time is less than 10 seconds. ||
