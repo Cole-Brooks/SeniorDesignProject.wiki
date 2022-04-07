@@ -44,6 +44,20 @@ Turn on the power.
   </tr>
 </table>
 
+## parkIn.py to add
+<table>
+  <tr>
+    <th>Test Step</th>
+    <th>Expected</th>
+    <th>Result</th>
+  </tr>
+  <tr>
+    <td width="400"></td>
+    <td width="500"></td>
+    <td width="400"></td>
+  </tr>
+</table>
+
 ## Main.py. This part contains camera, motion sensor, and GUI tests.
 <table>
   <tr>
