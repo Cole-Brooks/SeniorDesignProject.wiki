@@ -10,6 +10,8 @@ Set up a testing parking lot and a testing user account in the database (through
 Ex: parkinglot: Hongyu Private, 411 E Market S.t., free_spots 3, max_overdue 50
 Ex: car: LMW737, owner is testUserCB
 
+
+Update 04/17/2022, unit test for all but parkIn.py passed, there were two columns need default value/nullable.
 ## sendAlert.py
 <table>
   <tr>
