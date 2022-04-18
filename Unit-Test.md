@@ -51,37 +51,37 @@ Update 04/17/2022, unit test for all but parkIn.py passed, there were two column
   <tr>
     <td width="400">run parkIn.py from cli: python3 parkIn.py</td>
     <td width="500">print current fee_per_hour, free_spots, max_overdue, admin_phone_num. Then parkIn</td>
-    <td width="400"></td>
+    <td width="400">Same as Expected</td>
   </tr>
   <tr>
     <td width="400">check database for car info, parking lot info</td>
     <td width="500">DB should have car info updated, parking lot free spots updated</td>
-    <td width="400"></td>
+    <td width="400">Same as Expected</td>
   </tr>
   <tr>
     <td width="400">wait for some time (ex: 1 min), run parkIn.py from cli: python3 parkIn.py</td>
     <td width="500">print current fee_per_hour, free_spots, max_overdue, admin_phone_num. Then parkOut</td>
-    <td width="400">todo</td>
+    <td width="400">Same as Expected</td>
   </tr>
   <tr>
-    <td width="400">check database for car info, parking lot info, parking-history</td>
-    <td width="500">the DB should contains a new entry for history, parking lot freespots return to before, car info updated</td>
-    <td width="400">todo</td>
+    <td width="400">check database for car info, parking lot info, parking-history, user balance</td>
+    <td width="500">the DB should contains a new entry for history, parking lot freespots return to before, car info updated; user balance should update</td>
+    <td width="400">Same as Expected</td>
   </tr>
   <tr>
     <td width="400">change the platenumber into unregistered one, comment out except parkIn logic in the __main__; run parkIn.py from cli: python3 parkIn.py</td>
     <td width="500">should display message rejecting the parkin due to not registered</td>
-    <td width="400">todo</td>
+    <td width="400">Same as Expected</td>
   </tr>
   <tr>
     <td width="400">change the maxOverdue to a value lower than the customer's balance, comment out except parkIn logic in the __main__; run parkIn.py from cli: python3 parkIn.py</td>
     <td width="500">should display message rejecting the parkin due to overdue</td>
-    <td width="400">todo</td>
+    <td width="400">Same as Expected</td>
   </tr>
   <tr>
-    <td width="400">change the freespots to 0, comment out except parkIn logic in the __main__; run parkIn.py from cli: python3 parkIn.py</td>
+    <td width="400">restore max_overdue to a higher value; change the freespots to 0, comment out except parkIn logic in the __main__; run parkIn.py from cli: python3 parkIn.py</td>
     <td width="500">should display message rejecting the parkin due to Full</td>
-    <td width="400">todo</td>
+    <td width="400">Same as Expected</td>
   </tr>
 </table>
 
