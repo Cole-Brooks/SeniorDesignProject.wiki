@@ -4,20 +4,21 @@ This test may be performed with or without a vehicle for convenience. In the cas
 | Test Step | Results |
 | ------------- | ------------- |
 | Run setup procedures to get the system into a known starting state  | Content Cell  |
-| Approach the camera with either a vehicle or your hand. Observe that the system takes a photo by looking for an image in the working directory of the raspberry pi | Content Cell  |
 
 ## The system shall use images from camera to calculate the cost due for parking based on time between the entry and exit of the vehicle from the parking lot 
 | Test Step | Results |
 | ------------- | ------------- |
-| Approach System Entry with Vehicle, observe that the gate opens. ||
-| Move Vehicle past the gate, observe the gate closes. ||
-| Approach System Exit with Vehicle, observe the gate opens. ||
+| Approach System Entry with Vehicle registered and owner account is not too much overdue, observe that the gate opens. ||
+| After a while, observe the gate closes. (we don't actually drive pass it since there is not enough space) ||
+| Repeat the above two steps for parking out. Observe that the GUI this time should indicate you parked out this time. ||
 | Observe that a charge is added to the account the vehicle is registered with. Confirm that the time matches the charge applied to account. ||
 
 ## The system should include a small display to provide information to users. 
 | Test Step | Results |
 | ------------- | ------------- |
-| Does the system have a display? ||
+| the GUI should display the current parking fee_per_hour, max_overdue for the parking lot it belongs ||
+| during parking in and parking out, it should provide feedbacks to user ||
+
 
 ## The system shall use a web application as a user interface (UI) for user interaction 
 | Test Step | Results |
@@ -74,6 +75,7 @@ This test may be performed with or without a vehicle for convenience. In the cas
 | Test Step | Results |
 | ------------- | ------------- |
 | Remove license plate from test vehicle. Approach the system with the vehicle. Observe the display posts a notification that the system cannot recognize the vehicle. ||
+| Make the parking lot allow less overdue than the test account. Approach the system with the vehicle. Observe the display posts a notification that the system cannot recognize the vehicle. ||
 
 ## The system shall function within 10 seconds
 | Test Step | Results |
