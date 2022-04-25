@@ -12,6 +12,7 @@ Ex: car: LMW737, owner is testUserCB
 
 
 Update 04/17/2022, unit test for all but parkIn.py passed, there were two columns need default value/nullable.
+Update: modified pgplsql function for inserting default value. all unit tests passed.
 ## sendAlert.py
 <table>
   <tr>
