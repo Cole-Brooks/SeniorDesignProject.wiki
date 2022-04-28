@@ -64,12 +64,11 @@ This test may be performed with or without a vehicle for convenience. In the cas
 | ------------- | ------------- |
 | Does web application have a user history view? ||
 
-## The system shall notify admin whenever the onsite system disconnects from the server 
+## The system shall notify admin when one of the pins is disconnected from Pi 
 | Test Step | Results |
 | ------------- | ------------- |
 | Disconnect Camera from System, observe admin notification ||
-| Disconnect motion sensor from system, observe admin notification ||
-| Disconnect raspberry pi from power, observe admin notification ||
+| Disconnect one of the pins from Pi (repeat for all pins), observe admin notification ||
 
 ## The system should display warning and block users from entering when the user is not valid
 | Test Step | Results |
