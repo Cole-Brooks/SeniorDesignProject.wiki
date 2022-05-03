@@ -22,7 +22,7 @@ Then run "python3 main.py" in cli
 
 # Web application
 
-##For Developers
+## For Developers
 
-##For parking lots administrators and customers
+## For parking lots administrators and customers
  
