@@ -20,4 +20,9 @@ Assume you get all the components from us, then you need to put the camera somew
 Assume database credentials are set up, modify main.py on the variable "plAddr" into your parkinglot address.
 Then run "python3 main.py" in cli
 
-# Web interface User Manual
+# Web application
+
+##For Developers
+
+##For parking lots administrators and customers
+ 
