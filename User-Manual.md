@@ -24,5 +24,10 @@ Then run "python3 main.py" in cli
 
 ## For Developers
 
+First of all, the project uses Django for the backend and HTML, CSS and Bootstrap for the frontend. Assuming you have python installed in your machine; the following are the the steps that need to be taken in order to run the project on your development environment:
+
+#### 1) Create a python virtual environment and activate it once it has been created
+#### 2) 
+
 ## For parking lots administrators and customers
  
