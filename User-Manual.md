@@ -24,7 +24,7 @@ Then run "python3 main.py" in cli
 
 ## For Developers
 
-First of all, the project uses Django with MVC(MVT) architecture for the backend and HTML, CSS and Bootstrap for the frontend. Assuming you have python installed in your machine; the following are the the steps that need to be taken in order to run the project on your development environment:
+First, the project uses Django with MVC(MVT) architecture for the backend and HTML, CSS and Bootstrap for the frontend. Assuming you have python installed in your machine; the following are the steps that need to be taken in order to run the project on your development environment:
 
 1) Clone the project(main branch) from its repository to your desired directory.
 2) Create a python virtual environment within the parent directory of where you cloned the project and activate it once it has been created.
