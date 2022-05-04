@@ -53,7 +53,7 @@ From here, you have everything you need to add new features and improve existing
 
 ### Administrators
 
-Assuming you have your hardware equipment set up. In order to use our product, as an administrator of a parking lot, you need to create an account on our platform. Once you create your [Smart 2 Park account](https://www.smart2park.com/users/accounts/register/), you will have access to all the features you need to manage your account and the parking lots that you are responsible for on our platform as show below:
+Assuming you have your hardware equipment set up. In order to use our product, as an administrator of a parking lot, you need to create an account on our platform. Once you create your [Smart 2 Park account](https://www.smart2park.com/users/accounts/register/), you can log in if you are not automatically logged in by the system, then you will have access to all the features you need to manage your account and the parking lots that you are responsible for on our platform as show below:
 
 #### Registering a parking lot
 
@@ -61,7 +61,7 @@ Assuming you have your hardware equipment set up. In order to use our product, a
 
 ### Customers
 
-As a customer, you also need a [Smart 2 Park account](https://www.smart2park.com/users/accounts/register/). Once you create an account, you will have access to all the features you need to manage your account, cars information, pay your due fees, etc. as shown below:
+As a customer, you also need a [Smart 2 Park account](https://www.smart2park.com/users/accounts/register/). Once you create an account, you can log in if you are not automatically logged in by the system, then you will have access to all the features you need to manage your account, cars information, pay your due fees, etc. as shown below:
 
 #### Registering a car to our system
 
@@ -69,7 +69,7 @@ As a customer, you also need a [Smart 2 Park account](https://www.smart2park.com
 
 #### Managing bills
 
-<img width="1680" alt="Screen Shot 2022-05-03 at 8 32 01 PM" src="https://user-images.githubusercontent.com/42876758/166612209-377fe68f-67b8-4856-ad3a-fb1264ea9580.png">
+<img width="1680" alt="Screen Shot 2022-05-03 at 9 00 18 PM" src="https://user-images.githubusercontent.com/42876758/166614067-87961f78-974d-4046-a066-1331868a3c1b.png">
 
 As visitor to our platform, you can find parking lots on your current location and search for parking lots by name, city or zip code to get the information you need as shown below:
 
