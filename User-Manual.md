@@ -63,7 +63,7 @@ Assuming you have your hardware equipment set up. In order to use our product, a
 
 As a customer, you also need a [Smart 2 Park account](https://www.smart2park.com/users/accounts/register/). Once you create an account, you can log in if you are not automatically logged in by the system, then you will have access to all the features you need to manage your account, cars information, pay your due fees, etc. as shown below:
 
-#### Registering a car to our system
+#### Registering a car
 
 <img width="1680" alt="Screen Shot 2022-05-03 at 8 30 26 PM" src="https://user-images.githubusercontent.com/42876758/166612110-b4a51ccb-e558-44bc-8bb1-5eee10a8d91c.png">
 
