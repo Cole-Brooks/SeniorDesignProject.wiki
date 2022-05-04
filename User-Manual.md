@@ -26,8 +26,16 @@ Then run "python3 main.py" in cli
 
 First of all, the project uses Django for the backend and HTML, CSS and Bootstrap for the frontend. Assuming you have python installed in your machine; the following are the the steps that need to be taken in order to run the project on your development environment:
 
-#### 1) Create a python virtual environment and activate it once it has been created
-#### 2) 
+#### 1) Clone the project from its repository to your desired directory.
+#### 2) Create a python virtual environment within the parent directory of where you cloned the project and activate it once it has been created.
+#### 3) Install requirements with this command: pip install requirements.txt
+#### 4) Add missing environment variables, including the secret key to the settings file.
+#### 5) Make migrations with this command: python manage.py makemigrations.
+#### 6) Reproduce the database schemas with this command: python manage.py migrate.
+#### 7) Create a superuser with this command: python manage.py createsuperuser and enter needed information.
+#### 8) Once the superuser has been created, log into your account as shown below:
+
+<img width="1680" alt="Screen Shot 2022-05-03 at 7 39 34 PM" src="https://user-images.githubusercontent.com/42876758/166608933-2f365740-7c36-4c94-b0bc-e05791011b32.png">
 
 ## For parking lots administrators and customers
  
