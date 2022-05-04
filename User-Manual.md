@@ -24,7 +24,7 @@ Then run "python3 main.py" in cli
 
 ## For Developers
 
-First of all, the project uses Django for the backend and HTML, CSS and Bootstrap for the frontend. Assuming you have python installed in your machine; the following are the the steps that need to be taken in order to run the project on your development environment:
+First of all, the project uses Django with MVC(MVT) architecture for the backend and HTML, CSS and Bootstrap for the frontend. Assuming you have python installed in your machine; the following are the the steps that need to be taken in order to run the project on your development environment:
 
 1) Clone the project(main branch) from its repository to your desired directory.
 2) Create a python virtual environment within the parent directory of where you cloned the project and activate it once it has been created.
@@ -53,4 +53,22 @@ From here, you have everything you need to add new features and improve existing
 
 ### Administrators
 
-Assuming you have In order to use our product, an administrator of a parking lot, you need to create an account on our platform. Once you creates your account, you will have access  
+Assuming you have anything to hardware equipment set up. In order to use our product, as an administrator of a parking lot, you need to create an account on our platform. Once you create your [Smart 2 Park account](https://www.smart2park.com/users/accounts/register/), you will have access to all the features you need to manage your account and the parking lots that you are responsible for on our platform as show below:
+
+## Registering a parking lot
+
+<img width="1680" alt="Screen Shot 2022-05-03 at 8 36 16 PM" src="https://user-images.githubusercontent.com/42876758/166612457-f7a15440-f4f4-4600-aac3-1be7a1a90026.png">
+
+### Customers
+
+As a customer, you also need to a [Smart 2 Park account](https://www.smart2park.com/users/accounts/register/). Once you create an account, you will access to all the features you need to manage your account, cars information, pay your due fees, etc. as shown below:
+
+## Registering a car to our system
+
+<img width="1680" alt="Screen Shot 2022-05-03 at 8 30 26 PM" src="https://user-images.githubusercontent.com/42876758/166612110-b4a51ccb-e558-44bc-8bb1-5eee10a8d91c.png">
+
+## Managing bills
+
+<img width="1680" alt="Screen Shot 2022-05-03 at 8 32 01 PM" src="https://user-images.githubusercontent.com/42876758/166612209-377fe68f-67b8-4856-ad3a-fb1264ea9580.png">
+
+ 
