@@ -18,7 +18,8 @@ Step3: follow the next section
 Assume you get all the components from us, then you need to put the camera somewhere can capture the front car plate in 1 meter. For the motion sensor, place it near the gate (either on the side so that the leftside/rightside of the car will block it when drive in front of the gate, or directly facing the car's front end). The motion sensor utilizes ultra sonic for detecting obstacles, so if you place it too high, the sound may get bounced elsewhere by the car's hood. We recommend placing it the same height as your car plate.
 
 Assume database credentials are set up, modify main.py on the variable "plAddr" into your parkinglot address.
-Then run "python3 main.py" in cli
+Open terminal, copy the path of the edgeProcessor directory, enter "cd $path" to switch to edgeProcessor directory
+Then enter "python3 main.py" to run the program.
 
 # Web application
 
